@@ -221,15 +221,12 @@ Worked with KNN, SVM and K-Means models, along with preprocessing, feature selec
 
 <a href="https://github.com/Harsimran-singh-7765">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harsimran-singh-7765&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
 </a>
 
 <img width="49%" src="https://streak-stats.demolab.com/?user=Harsimran-singh-7765&hide_border=true&background=0B1020&border=2B2540&stroke=574274&ring=B9A7E8&fire=C87855&currStreakNum=F5F0FF&sideNums=F5F0FF&currStreakLabel=B9A7E8&sideLabels=C9C4D8&dates=9A93AE" />
 
 <br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsimran-singh-7765&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
